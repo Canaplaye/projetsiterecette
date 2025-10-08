@@ -1,0 +1,14 @@
+.Accueil {
+    display: inline-block;
+}
+    th, td,a {
+  border: 1px solid none;
+  border-radius: 10px;
+  padding: 10px;
+  color: rgb(0, 0, 0);/* text couleur noir */
+  font-family: poppins;
+    text-decoration: none; 
+    
+
+}
+

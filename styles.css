@@ -1,0 +1,125 @@
+/* Police globale */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Menu */
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 50px;
+font-family: "Montserra", sans-serif;
+font-weight: 700;
+
+}
+
+/* Liste horizontale */
+nav ul {
+  list-style: none;          /* enlève les puces */
+  display: flex;             /* met en ligne */
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+
+}
+
+/* Éléments de menu */
+nav li {
+  margin: 10 15px;            /* espace entre les liens */
+}
+
+/* Liens */
+nav a {
+  text-decoration: none;     /* pas de soulignement */
+  color: #474747;
+  font-size: 30px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+nav a.connexion{
+background-color: rgb(243, 158, 0);
+color: rgb(255, 255, 255);
+
+}
+/* Effet au survol */
+nav a:hover {
+  background-color: rgb(243, 158, 0);
+  color: white;
+}
+
+/* Bannière*/
+
+.banniere{
+  position: relative;
+  width: 100%;
+  padding: 0 50px; /*marge invisible droite/gauche*/
+  margin-top: 60px;
+  box-sizing: border-box;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+.banniere img {
+    border-radius: 15px;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+
+.banniere-lien {
+  position: absolute;       /* place le texte par-dessus l'image */
+  top: 70%;                 /* centre verticalement */
+  left: 70%;                /* centre horizontalement */
+  transform: translate(-50%, -50%); /* ajuste le centrage exact */
+  color: white;             /* couleur du texte */
+  font-size: 2rem;          /* taille du texte */
+  font-family: 'Pacifico', ;
+  text-decoration: none;    /* supprime le soulignement du lien */
+  background-color: rgba(0, 0, 0, 0.4); /* léger fond semi-transparent pour lisibilité */
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7); 
+
+}
+
+.banniere-lien:hover {
+  background-color: rgba(243,158,0); /* effet au survol */
+}
+
+.banniere-h1{
+  position: absolute;
+  top: 25px;
+  left: 70px;
+  color: white;
+  font-family: 'Pacifico', ;
+  font-size: 4rem;
+  margin: 0;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7); 
+}
+
+.highlight {
+  color:rgba(243, 158, 0,1);
+}
+
+.banniere-p{ /*paragraphe de bannière*/
+  position: absolute;
+  top: 90px;           /* juste sous le h1 */
+  left: 70px;
+  color: white;
+  font-family: 'Pacifico', ;
+  font-size: 40px;
+  max-width: 1000px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+
+}
+
